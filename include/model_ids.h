@@ -3,6 +3,13 @@
 
 #define MODEL_NONE                             0x00
 
+#define MODEL_BeachBallSpecular 0xf0
+#define MODEL_BeachBallTexSpecular 0xf1
+#define MODEL_BeachBallHilite 0xf2
+#define MODEL_PunchBowl 0xf3
+#define MODEL_Turtle 0xf4
+#define MODEL_BumpMapSphere 0xf5
+
 /* Global models that are loaded for every level */
 
 #define MODEL_MARIO                            0x01        // mario_geo

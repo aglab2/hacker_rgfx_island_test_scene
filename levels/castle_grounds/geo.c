@@ -14,3 +14,10 @@
 #include "levels/castle_grounds/header.h"
 
 #include "levels/castle_grounds/geo.inc.c"
+
+#include "levels/castle_grounds/BeachBallHilite/geo.inc.c"
+#include "levels/castle_grounds/BeachBallSpecular/geo.inc.c"
+#include "levels/castle_grounds/BeachBallTexSpecular/geo.inc.c"
+#include "levels/castle_grounds/BumpMapSphere/geo.inc.c"
+#include "levels/castle_grounds/Turtle/geo.inc.c"
+#include "levels/castle_grounds/PunchBowl/geo.inc.c"

@@ -1,0 +1,7 @@
+extern const GeoLayout BeachBallSpecular_geo[];
+extern Vtx BeachBallSpecular_BeachBallSpecular_mesh_layer_1_vtx_cull[8];
+extern Vtx BeachBallSpecular_BeachBallSpecular_mesh_layer_1_vtx_0[121];
+extern Gfx BeachBallSpecular_BeachBallSpecular_mesh_layer_1_tri_0[];
+extern Gfx mat_BeachBallSpecular_BeachBallSpecularMat_layer1[];
+extern Gfx mat_revert_BeachBallSpecular_BeachBallSpecularMat_layer1[];
+extern Gfx BeachBallSpecular_BeachBallSpecular_mesh_layer_1[];

@@ -8,3 +8,10 @@
 #include "levels/castle_grounds/areas/1/movtext.inc.c"
 
 #include "levels/castle_grounds/leveldata.inc.c"
+
+#include "levels/castle_grounds/BeachBallHilite/model.inc.c"
+#include "levels/castle_grounds/BeachBallSpecular/model.inc.c"
+#include "levels/castle_grounds/BeachBallTexSpecular/model.inc.c"
+#include "levels/castle_grounds/BumpMapSphere/model.inc.c"
+#include "levels/castle_grounds/Turtle/model.inc.c"
+#include "levels/castle_grounds/PunchBowl/model.inc.c"

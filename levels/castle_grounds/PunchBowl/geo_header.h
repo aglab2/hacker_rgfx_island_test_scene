@@ -1,0 +1,11 @@
+extern const GeoLayout PunchBowl_geo[];
+extern Vtx PunchBowl_PunchBowl_mesh_layer_5_vtx_cull[8];
+extern Vtx PunchBowl_PunchBowl_mesh_layer_5_vtx_0[18];
+extern Gfx PunchBowl_PunchBowl_mesh_layer_5_tri_0[];
+extern Vtx PunchBowl_PunchBowl_mesh_layer_5_vtx_1[171];
+extern Gfx PunchBowl_PunchBowl_mesh_layer_5_tri_1[];
+extern Gfx mat_PunchBowl_PunchBowlPunchMat_layer5[];
+extern Gfx mat_revert_PunchBowl_PunchBowlPunchMat_layer5[];
+extern Gfx mat_PunchBowl_PunchBowlGlassMat_layer5[];
+extern Gfx mat_revert_PunchBowl_PunchBowlGlassMat_layer5[];
+extern Gfx PunchBowl_PunchBowl_mesh_layer_5[];

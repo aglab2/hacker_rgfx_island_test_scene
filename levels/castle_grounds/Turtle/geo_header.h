@@ -1,0 +1,15 @@
+extern const GeoLayout Turtle_geo[];
+extern u8 Turtle_turtle_shell_ci4_ci4[];
+extern u8 Turtle_turtle_shell_ci4_pal_rgba16[];
+extern u8 Turtle_turtle_body_ci4_ci4[];
+extern u8 Turtle_turtle_body_ci4_pal_rgba16[];
+extern Vtx Turtle_Turtle_mesh_layer_1_vtx_cull[8];
+extern Vtx Turtle_Turtle_mesh_layer_1_vtx_0[74];
+extern Gfx Turtle_Turtle_mesh_layer_1_tri_0[];
+extern Vtx Turtle_Turtle_mesh_layer_1_vtx_1[66];
+extern Gfx Turtle_Turtle_mesh_layer_1_tri_1[];
+extern Gfx mat_Turtle_TurtleShellMat_layer1[];
+extern Gfx mat_revert_Turtle_TurtleShellMat_layer1[];
+extern Gfx mat_Turtle_TurtleBodyMat_layer1[];
+extern Gfx mat_revert_Turtle_TurtleBodyMat_layer1[];
+extern Gfx Turtle_Turtle_mesh_layer_1[];
