@@ -162,7 +162,7 @@
  * A built-in profiler is available for F3DEX3 and can be enabled inside config/config_debug.h
  * under DEBUG_F3DEX3_PROFILER.
  */
-#define F3DEX_VERSION 2
+#define F3DEX_VERSION 3
 
 /**
  * Enables usage of the line microcode. It can be loaded with gSPLoadUcode within a display list.
