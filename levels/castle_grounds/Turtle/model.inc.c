@@ -1,4 +1,5 @@
-ALIGNED8 u8 Turtle_turtle_shell_ci4_ci4[] = {
+Gfx Turtle_turtle_shell_ci4_ci4_aligner[] = {gsSPEndDisplayList()};
+u8 Turtle_turtle_shell_ci4_ci4[] = {
 	0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 0x00, 
 	0x00, 0x00, 0x01, 0x11, 0x11, 0x11, 0x11, 0x11, 
 	0x11, 0x11, 0x11, 0x12, 0x34, 0x44, 0x56, 0x77, 
@@ -258,7 +259,8 @@ ALIGNED8 u8 Turtle_turtle_shell_ci4_ci4[] = {
 	
 };
 
-ALIGNED8 u8 Turtle_turtle_shell_ci4_pal_rgba16[] = {
+Gfx Turtle_turtle_shell_ci4_pal_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 Turtle_turtle_shell_ci4_pal_rgba16[] = {
 	0xad, 0xad, 0x20, 0x81, 0x7a, 0x81, 0xc3, 0xc1, 
 	0xfd, 0x01, 0xe4, 0x81, 0xcc, 0xc1, 0xfd, 0xc1, 
 	0x52, 0x95, 0xed, 0x41, 0xa3, 0x41, 0x8b, 0x41, 
@@ -266,7 +268,8 @@ ALIGNED8 u8 Turtle_turtle_shell_ci4_pal_rgba16[] = {
 	
 };
 
-ALIGNED8 u8 Turtle_turtle_body_ci4_ci4[] = {
+Gfx Turtle_turtle_body_ci4_ci4_aligner[] = {gsSPEndDisplayList()};
+u8 Turtle_turtle_body_ci4_ci4[] = {
 	0x00, 0x01, 0x20, 0x00, 0x03, 0x11, 0x23, 0x00, 
 	0x04, 0x11, 0x30, 0x00, 0x32, 0x11, 0x56, 0x55, 
 	0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 0x11, 
@@ -398,7 +401,8 @@ ALIGNED8 u8 Turtle_turtle_body_ci4_ci4[] = {
 	
 };
 
-ALIGNED8 u8 Turtle_turtle_body_ci4_pal_rgba16[] = {
+Gfx Turtle_turtle_body_ci4_pal_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 Turtle_turtle_body_ci4_pal_rgba16[] = {
 	0xf3, 0x01, 0x28, 0x81, 0x69, 0x43, 0xba, 0x41, 
 	0x91, 0x81, 0xb3, 0xc1, 0xc3, 0x41, 0x50, 0xc1, 
 	0x41, 0x41, 0x6a, 0x41, 0xf3, 0x81, 0x8b, 0x41, 
@@ -663,7 +667,7 @@ Gfx Turtle_Turtle_mesh_layer_1_tri_1[] = {
 
 
 Gfx mat_Turtle_TurtleShellMat_layer1[] = {
-	gsSPGeometryMode(0, G_FRESNEL_ALPHA),
+	gsSPSetGeometryMode(G_FRESNEL_ALPHA),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, 1, COMBINED, PRIMITIVE, SHADE_ALPHA, PRIMITIVE, 0, 0, 0, COMBINED),
 	gsSPFresnel(0x027b, 0xffc0),
@@ -685,7 +689,7 @@ Gfx mat_Turtle_TurtleShellMat_layer1[] = {
 };
 
 Gfx mat_revert_Turtle_TurtleShellMat_layer1[] = {
-	gsSPGeometryMode(G_FRESNEL_ALPHA, 0),
+	gsSPClearGeometryMode(G_FRESNEL_ALPHA),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetTextureLUT(G_TT_NONE),
@@ -696,7 +700,9 @@ Gfx mat_revert_Turtle_TurtleShellMat_layer1[] = {
 };
 
 Gfx mat_Turtle_TurtleBodyMat_layer1[] = {
-	gsSPGeometryMode(0, G_FRESNEL_ALPHA),
+	gsSPSetGeometryMode(G_FRESNEL_ALPHA),
+	gsSPLightColor(LIGHT_1, 0xFFFFFFFF),
+	gsSPLightColor(LIGHT_2, 0x7F7F7FFF),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, 1, COMBINED, PRIMITIVE, SHADE_ALPHA, PRIMITIVE, 0, 0, 0, COMBINED),
 	gsSPFresnel(0x027b, 0xffc0),
@@ -718,7 +724,7 @@ Gfx mat_Turtle_TurtleBodyMat_layer1[] = {
 };
 
 Gfx mat_revert_Turtle_TurtleBodyMat_layer1[] = {
-	gsSPGeometryMode(G_FRESNEL_ALPHA, 0),
+	gsSPClearGeometryMode(G_FRESNEL_ALPHA),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetTextureLUT(G_TT_NONE),
@@ -739,6 +745,10 @@ Gfx Turtle_Turtle_mesh_layer_1[] = {
 	gsSPDisplayList(mat_Turtle_TurtleBodyMat_layer1),
 	gsSPDisplayList(Turtle_Turtle_mesh_layer_1_tri_1),
 	gsSPDisplayList(mat_revert_Turtle_TurtleBodyMat_layer1),
+	gsSPEndDisplayList(),
+};
+
+Gfx Turtle_final_revert_mesh_layer_1[] = {
 	gsDPPipeSync(),
 	gsSPSetGeometryMode(G_LIGHTING),
 	gsSPClearGeometryMode(G_TEXTURE_GEN),

@@ -365,7 +365,9 @@ Gfx mat_revert_PunchBowl_PunchBowlPunchMat_layer5[] = {
 };
 
 Gfx mat_PunchBowl_PunchBowlGlassMat_layer5[] = {
-	gsSPGeometryMode(0, G_PACKED_NORMALS | G_LIGHTING_SPECULAR | G_FRESNEL_ALPHA),
+	gsSPSetGeometryMode(G_LIGHTING_SPECULAR | G_FRESNEL_ALPHA | G_PACKED_NORMALS),
+	gsSPLightColor(LIGHT_1, 0xFFFFFFFF),
+	gsSPLightColor(LIGHT_2, 0x7F7F7FFF),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(0, 0, 0, SHADE, 0, 0, 0, SHADE, COMBINED, 0, PRIMITIVE, 0, COMBINED, 0, PRIMITIVE, 0),
 	gsSPFresnel(0xff02, 0x00b1),
@@ -379,7 +381,7 @@ Gfx mat_PunchBowl_PunchBowlGlassMat_layer5[] = {
 };
 
 Gfx mat_revert_PunchBowl_PunchBowlGlassMat_layer5[] = {
-	gsSPGeometryMode(G_PACKED_NORMALS | G_LIGHTING_SPECULAR | G_FRESNEL_ALPHA, 0),
+	gsSPClearGeometryMode(G_LIGHTING_SPECULAR | G_FRESNEL_ALPHA | G_PACKED_NORMALS),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetCycleType(G_CYC_1CYCLE),
@@ -399,6 +401,10 @@ Gfx PunchBowl_PunchBowl_mesh_layer_5[] = {
 	gsSPDisplayList(mat_PunchBowl_PunchBowlGlassMat_layer5),
 	gsSPDisplayList(PunchBowl_PunchBowl_mesh_layer_5_tri_1),
 	gsSPDisplayList(mat_revert_PunchBowl_PunchBowlGlassMat_layer5),
+	gsSPEndDisplayList(),
+};
+
+Gfx PunchBowl_final_revert_mesh_layer_5[] = {
 	gsDPPipeSync(),
 	gsSPSetGeometryMode(G_LIGHTING),
 	gsSPClearGeometryMode(G_TEXTURE_GEN),

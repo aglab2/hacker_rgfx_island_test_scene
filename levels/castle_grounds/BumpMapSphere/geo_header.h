@@ -7,3 +7,4 @@ extern Gfx BumpMapSphere_BumpMapSphere_mesh_layer_1_tri_0[];
 extern Gfx mat_BumpMapSphere_BumpMapMat_layer1[];
 extern Gfx mat_revert_BumpMapSphere_BumpMapMat_layer1[];
 extern Gfx BumpMapSphere_BumpMapSphere_mesh_layer_1[];
+extern Gfx BumpMapSphere_final_revert_mesh_layer_1[];

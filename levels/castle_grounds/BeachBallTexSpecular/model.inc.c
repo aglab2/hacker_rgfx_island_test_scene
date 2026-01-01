@@ -1,4 +1,5 @@
-ALIGNED8 u8 BeachBallTexSpecular_beachball_rgba16_rgba16[] = {
+Gfx BeachBallTexSpecular_beachball_rgba16_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 BeachBallTexSpecular_beachball_rgba16_rgba16[] = {
 	0xef, 0x7b, 0xef, 0x7b, 0xef, 0x7b, 0xef, 0x7b, 
 	0xef, 0x7b, 0xef, 0x7b, 0xef, 0x7b, 0xef, 0x7b, 
 	0xe1, 0x4d, 0xe1, 0x4d, 0xe1, 0x4d, 0xe1, 0x4d, 
@@ -210,14 +211,18 @@ Gfx BeachBallTexSpecular_BeachBallTexSpecular_mesh_layer_1_tri_0[] = {
 
 
 Gfx mat_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1[] = {
-	gsSPGeometryMode(0, G_LIGHTING_SPECULAR | G_FOG),
+	gsSPSetGeometryMode(G_LIGHTING_SPECULAR),
+	gsSPLightColor(LIGHT_1, 0xFFFFFFFF),
+	gsSPLightColor(LIGHT_2, 0x7F7F7FFF),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, 1, SHADE, COMBINED, SHADE, COMBINED, 0, 0, 0, COMBINED),
+	gsDPSetFogColor(0xff, 0xff, 0xff, 255),
+	gsSPFogPosition(900, 1000),
 	gsDPSetAlphaDither(G_AD_NOISE),
 	gsDPSetTextureFilter(G_TF_POINT),
 	gsDPSetCycleType(G_CYC_2CYCLE),
 	gsDPPipelineMode(G_PM_NPRIMITIVE),
-	gsDPSetRenderMode(G_RM_FOG_SHADE_A, G_RM_AA_ZB_OPA_SURF2),
+	gsDPSetRenderMode(G_RM_PASS, G_RM_AA_ZB_OPA_SURF2),
 	gsSPTexture(65535, 65535, 0, 0, 1),
 	gsDPSetTextureImage(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 1, BeachBallTexSpecular_beachball_rgba16_rgba16),
 	gsDPSetTile(G_IM_FMT_RGBA, G_IM_SIZ_16b_LOAD_BLOCK, 0, 0, 7, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0, G_TX_WRAP | G_TX_NOMIRROR, 0, 0),
@@ -228,7 +233,7 @@ Gfx mat_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1[] = {
 };
 
 Gfx mat_revert_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1[] = {
-	gsSPGeometryMode(G_LIGHTING_SPECULAR | G_FOG, 0),
+	gsSPClearGeometryMode(G_LIGHTING_SPECULAR),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetTextureFilter(G_TF_BILERP),
@@ -246,6 +251,10 @@ Gfx BeachBallTexSpecular_BeachBallTexSpecular_mesh_layer_1[] = {
 	gsSPDisplayList(mat_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1),
 	gsSPDisplayList(BeachBallTexSpecular_BeachBallTexSpecular_mesh_layer_1_tri_0),
 	gsSPDisplayList(mat_revert_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1),
+	gsSPEndDisplayList(),
+};
+
+Gfx BeachBallTexSpecular_final_revert_mesh_layer_1[] = {
 	gsDPPipeSync(),
 	gsSPSetGeometryMode(G_LIGHTING),
 	gsSPClearGeometryMode(G_TEXTURE_GEN),

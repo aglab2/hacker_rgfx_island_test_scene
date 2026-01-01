@@ -1,4 +1,5 @@
-ALIGNED8 u8 BumpMapSphere_grate_main_i4_i4[] = {
+Gfx BumpMapSphere_grate_main_i4_i4_aligner[] = {gsSPEndDisplayList()};
+u8 BumpMapSphere_grate_main_i4_i4[] = {
 	0x66, 0x88, 0x77, 0x77, 0x66, 0x56, 0x9a, 0x87, 
 	0x56, 0x88, 0x77, 0x77, 0x74, 0x46, 0x77, 0x76, 
 	0x66, 0x78, 0x87, 0x77, 0x65, 0x47, 0xa7, 0x77, 
@@ -258,7 +259,8 @@ ALIGNED8 u8 BumpMapSphere_grate_main_i4_i4[] = {
 	
 };
 
-ALIGNED8 u8 BumpMapSphere_grate_env_rgba16_rgba16[] = {
+Gfx BumpMapSphere_grate_env_rgba16_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 BumpMapSphere_grate_env_rgba16_rgba16[] = {
 	0x21, 0x09, 0x21, 0x09, 0x21, 0x09, 0x21, 0x09, 
 	0x21, 0x09, 0x18, 0xc7, 0x18, 0xc7, 0x18, 0xc7, 
 	0x18, 0xc7, 0x18, 0xc7, 0x18, 0xc7, 0x18, 0xc7, 
@@ -785,10 +787,14 @@ Gfx BumpMapSphere_BumpMapSphere_mesh_layer_1_tri_0[] = {
 
 
 Gfx mat_BumpMapSphere_BumpMapMat_layer1[] = {
-	gsSPGeometryMode(0, G_LIGHTTOALPHA | G_FRESNEL_COLOR),
+	gsSPSetGeometryMode(G_LIGHTTOALPHA | G_FRESNEL_COLOR),
+	//gsSPLightColor(LIGHT_1, 0xFFFFFFFF),
+	//gsSPLightColor(LIGHT_2, 0x7F7F7FFF),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, PRIMITIVE, SHADE, 0, TEXEL0, ENVIRONMENT, PRIMITIVE, 0, TEXEL0, ENVIRONMENT, COMBINED_ALPHA, COMBINED, SHADE, TEXEL1, PRIMITIVE, ENVIRONMENT),
 	gsSPFresnel(0xffb0, 0x0067),
+	//gsDPSetFogColor(0, 0, 0, 255),
+	//gsSPFogPosition(985, 1000),
 	gsDPSetAlphaDither(G_AD_NOISE),
 	gsDPSetCycleType(G_CYC_2CYCLE),
 	gsDPPipelineMode(G_PM_NPRIMITIVE),
@@ -810,7 +816,7 @@ Gfx mat_BumpMapSphere_BumpMapMat_layer1[] = {
 };
 
 Gfx mat_revert_BumpMapSphere_BumpMapMat_layer1[] = {
-	gsSPGeometryMode(G_LIGHTTOALPHA | G_FRESNEL_COLOR, 0),
+	gsSPClearGeometryMode(G_LIGHTTOALPHA | G_FRESNEL_COLOR),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetCycleType(G_CYC_1CYCLE),
@@ -827,6 +833,10 @@ Gfx BumpMapSphere_BumpMapSphere_mesh_layer_1[] = {
 	gsSPDisplayList(mat_BumpMapSphere_BumpMapMat_layer1),
 	gsSPDisplayList(BumpMapSphere_BumpMapSphere_mesh_layer_1_tri_0),
 	gsSPDisplayList(mat_revert_BumpMapSphere_BumpMapMat_layer1),
+	gsSPEndDisplayList(),
+};
+
+Gfx BumpMapSphere_final_revert_mesh_layer_1[] = {
 	gsDPPipeSync(),
 	gsSPSetGeometryMode(G_LIGHTING),
 	gsSPClearGeometryMode(G_TEXTURE_GEN),

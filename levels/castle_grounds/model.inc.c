@@ -1,4 +1,5 @@
-ALIGNED8 u8 castle_grounds_dl_coconut_rgba16_rgba16[] = {
+Gfx castle_grounds_dl_coconut_rgba16_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_coconut_rgba16_rgba16[] = {
 	0x62, 0x4d, 0x62, 0x4b, 0x6a, 0x4d, 0x6a, 0x8f, 
 	0x62, 0x4d, 0x62, 0x4f, 0x62, 0x0d, 0x62, 0x0b, 
 	0x6a, 0x8f, 0x62, 0x4b, 0x62, 0x4f, 0x72, 0xd1, 
@@ -258,7 +259,8 @@ ALIGNED8 u8 castle_grounds_dl_coconut_rgba16_rgba16[] = {
 	
 };
 
-ALIGNED8 u8 castle_grounds_dl_sand_rgba16_rgba16[] = {
+Gfx castle_grounds_dl_sand_rgba16_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_sand_rgba16_rgba16[] = {
 	0xbd, 0x67, 0xbd, 0x63, 0xbd, 0x65, 0xbd, 0x23, 
 	0xbd, 0x65, 0xc5, 0xa7, 0xbd, 0x65, 0xb5, 0x65, 
 	0xbd, 0x65, 0xbd, 0xa7, 0xbd, 0x63, 0xbd, 0x65, 
@@ -518,7 +520,8 @@ ALIGNED8 u8 castle_grounds_dl_sand_rgba16_rgba16[] = {
 	
 };
 
-ALIGNED8 u8 castle_grounds_dl_sand_scallops_i4_i4[] = {
+Gfx castle_grounds_dl_sand_scallops_i4_i4_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_sand_scallops_i4_i4[] = {
 	0xfe, 0xee, 0xee, 0xfe, 0xff, 0xfe, 0xde, 0xdd, 
 	0xcd, 0xdd, 0xdd, 0xdd, 0xde, 0xee, 0xff, 0xfe, 
 	0xce, 0xed, 0xdd, 0xed, 0xdd, 0xcd, 0xef, 0xfd, 
@@ -778,7 +781,8 @@ ALIGNED8 u8 castle_grounds_dl_sand_scallops_i4_i4[] = {
 	
 };
 
-ALIGNED8 u8 castle_grounds_dl_wood1_ci4_ci4[] = {
+Gfx castle_grounds_dl_wood1_ci4_ci4_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_wood1_ci4_ci4[] = {
 	0x00, 0x00, 0x00, 0x00, 0x11, 0x10, 0x11, 0x01, 
 	0x00, 0x00, 0x00, 0x00, 0x00, 0x10, 0x00, 0x12, 
 	0x10, 0x00, 0x11, 0x31, 0x10, 0x11, 0x00, 0x11, 
@@ -910,13 +914,15 @@ ALIGNED8 u8 castle_grounds_dl_wood1_ci4_ci4[] = {
 	
 };
 
-ALIGNED8 u8 castle_grounds_dl_wood1_ci4_pal_rgba16[] = {
+Gfx castle_grounds_dl_wood1_ci4_pal_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_wood1_ci4_pal_rgba16[] = {
 	0x5a, 0x0b, 0x62, 0x0b, 0x62, 0x4b, 0x59, 0xc9, 
 	0x52, 0x09, 0x51, 0xc9, 0x5a, 0x09, 0x51, 0xc7, 
 	
 };
 
-ALIGNED8 u8 castle_grounds_dl_palm_tree_bark_ci4_ci4[] = {
+Gfx castle_grounds_dl_palm_tree_bark_ci4_ci4_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_palm_tree_bark_ci4_ci4[] = {
 	0x01, 0x23, 0x04, 0x25, 0x60, 0x12, 0x30, 0x35, 
 	0x54, 0x04, 0x55, 0x46, 0x72, 0x70, 0x45, 0x54, 
 	0x65, 0x81, 0x63, 0x82, 0x44, 0x58, 0x76, 0x12, 
@@ -984,14 +990,16 @@ ALIGNED8 u8 castle_grounds_dl_palm_tree_bark_ci4_ci4[] = {
 	
 };
 
-ALIGNED8 u8 castle_grounds_dl_palm_tree_bark_ci4_pal_rgba16[] = {
+Gfx castle_grounds_dl_palm_tree_bark_ci4_pal_rgba16_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_palm_tree_bark_ci4_pal_rgba16[] = {
 	0x82, 0xd1, 0x62, 0x4d, 0x52, 0x0d, 0x6a, 0x8f, 
 	0x7a, 0x8f, 0x5a, 0x0d, 0x7a, 0xd1, 0x6a, 0x4f, 
 	0x51, 0xcd, 0x72, 0x91, 0x49, 0xcb, 0x49, 0xcd, 
 	0x41, 0xcb, 0x41, 0x8b, 0x31, 0x4b, 
 };
 
-ALIGNED8 u8 castle_grounds_dl_water_i4_i4[] = {
+Gfx castle_grounds_dl_water_i4_i4_aligner[] = {gsSPEndDisplayList()};
+u8 castle_grounds_dl_water_i4_i4[] = {
 	0x00, 0x0f, 0xff, 0x00, 0xff, 0xff, 0xff, 0xff, 
 	0xf0, 0x00, 0x00, 0x00, 0xff, 0xff, 0x00, 0x00, 
 	0xff, 0xff, 0xff, 0xff, 0xff, 0x00, 0x00, 0x00, 
@@ -4673,7 +4681,7 @@ Gfx castle_grounds_dl_Water_mesh_layer_5_tri_0[] = {
 };
 
 Gfx mat_castle_grounds_dl_CoconutMat_layer1[] = {
-	gsSPGeometryMode(0, G_FOG),
+	gsSPSetGeometryMode(G_FOG),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, 1, 0, 0, 0, COMBINED, 0, 0, 0, COMBINED),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -4690,7 +4698,7 @@ Gfx mat_castle_grounds_dl_CoconutMat_layer1[] = {
 };
 
 Gfx mat_revert_castle_grounds_dl_CoconutMat_layer1[] = {
-	gsSPGeometryMode(G_FOG, 0),
+	gsSPClearGeometryMode(G_FOG),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetCycleType(G_CYC_1CYCLE),
@@ -4700,7 +4708,7 @@ Gfx mat_revert_castle_grounds_dl_CoconutMat_layer1[] = {
 };
 
 Gfx mat_castle_grounds_dl_SandMat_layer1[] = {
-	gsSPGeometryMode(0, G_PACKED_NORMALS | G_FOG),
+	gsSPSetGeometryMode(G_FOG | G_PACKED_NORMALS),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, TEXEL1, 0, 0, 0, 0, 1, COMBINED, 0, SHADE, 0, 0, 0, 0, 1),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -4722,7 +4730,7 @@ Gfx mat_castle_grounds_dl_SandMat_layer1[] = {
 };
 
 Gfx mat_revert_castle_grounds_dl_SandMat_layer1[] = {
-	gsSPGeometryMode(G_PACKED_NORMALS | G_FOG, 0),
+	gsSPClearGeometryMode(G_FOG | G_PACKED_NORMALS),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetCycleType(G_CYC_1CYCLE),
@@ -4732,7 +4740,7 @@ Gfx mat_revert_castle_grounds_dl_SandMat_layer1[] = {
 };
 
 Gfx mat_castle_grounds_dl_TableMat_layer1[] = {
-	gsSPGeometryMode(0, G_FOG),
+	gsSPSetGeometryMode(G_FOG),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(TEXEL0, 0, SHADE, 0, 0, 0, 0, 1, 0, 0, 0, COMBINED, 0, 0, 0, COMBINED),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -4753,7 +4761,7 @@ Gfx mat_castle_grounds_dl_TableMat_layer1[] = {
 };
 
 Gfx mat_revert_castle_grounds_dl_TableMat_layer1[] = {
-	gsSPGeometryMode(G_FOG, 0),
+	gsSPClearGeometryMode(G_FOG),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetTextureLUT(G_TT_NONE),
@@ -4764,7 +4772,7 @@ Gfx mat_revert_castle_grounds_dl_TableMat_layer1[] = {
 };
 
 Gfx mat_castle_grounds_dl_BarkMat_layer1[] = {
-	gsSPGeometryMode(0, G_FOG),
+	gsSPSetGeometryMode(G_FOG),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(0, 0, 0, TEXEL0, 0, 0, 0, 1, COMBINED, 0, SHADE, 0, 0, 0, 0, 1),
 	gsDPSetAlphaDither(G_AD_NOISE),
@@ -4785,7 +4793,7 @@ Gfx mat_castle_grounds_dl_BarkMat_layer1[] = {
 };
 
 Gfx mat_revert_castle_grounds_dl_BarkMat_layer1[] = {
-	gsSPGeometryMode(G_FOG, 0),
+	gsSPClearGeometryMode(G_FOG),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetTextureLUT(G_TT_NONE),
@@ -4867,13 +4875,6 @@ Gfx castle_grounds_dl_Trees_mesh_layer_1[] = {
 	gsSPDisplayList(mat_castle_grounds_dl_BarkMat_layer1),
 	gsSPDisplayList(castle_grounds_dl_Trees_mesh_layer_1_tri_0),
 	gsSPDisplayList(mat_revert_castle_grounds_dl_BarkMat_layer1),
-	gsDPPipeSync(),
-	gsSPSetGeometryMode(G_LIGHTING),
-	gsSPClearGeometryMode(G_TEXTURE_GEN),
-	gsDPSetCombineLERP(0, 0, 0, SHADE, 0, 0, 0, ENVIRONMENT, 0, 0, 0, SHADE, 0, 0, 0, ENVIRONMENT),
-	gsSPTexture(65535, 65535, 0, 0, 0),
-	gsDPSetEnvColor(255, 255, 255, 255),
-	gsDPSetAlphaCompare(G_AC_NONE),
 	gsSPEndDisplayList(),
 };
 
@@ -4885,6 +4886,21 @@ Gfx castle_grounds_dl_Water_mesh_layer_5[] = {
 	gsSPDisplayList(mat_castle_grounds_dl_WaterMat_layer5),
 	gsSPDisplayList(castle_grounds_dl_Water_mesh_layer_5_tri_0),
 	gsSPDisplayList(mat_revert_castle_grounds_dl_WaterMat_layer5),
+	gsSPEndDisplayList(),
+};
+
+Gfx castle_grounds_dl_final_revert_mesh_layer_1[] = {
+	gsDPPipeSync(),
+	gsSPSetGeometryMode(G_LIGHTING),
+	gsSPClearGeometryMode(G_TEXTURE_GEN),
+	gsDPSetCombineLERP(0, 0, 0, SHADE, 0, 0, 0, ENVIRONMENT, 0, 0, 0, SHADE, 0, 0, 0, ENVIRONMENT),
+	gsSPTexture(65535, 65535, 0, 0, 0),
+	gsDPSetEnvColor(255, 255, 255, 255),
+	gsDPSetAlphaCompare(G_AC_NONE),
+	gsSPEndDisplayList(),
+};
+
+Gfx castle_grounds_dl_final_revert_mesh_layer_5[] = {
 	gsDPPipeSync(),
 	gsSPSetGeometryMode(G_LIGHTING),
 	gsSPClearGeometryMode(G_TEXTURE_GEN),

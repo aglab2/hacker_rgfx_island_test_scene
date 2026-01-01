@@ -9,3 +9,4 @@ extern Gfx mat_revert_PunchBowl_PunchBowlPunchMat_layer5[];
 extern Gfx mat_PunchBowl_PunchBowlGlassMat_layer5[];
 extern Gfx mat_revert_PunchBowl_PunchBowlGlassMat_layer5[];
 extern Gfx PunchBowl_PunchBowl_mesh_layer_5[];
+extern Gfx PunchBowl_final_revert_mesh_layer_5[];

@@ -6,3 +6,4 @@ extern Gfx BeachBallTexSpecular_BeachBallTexSpecular_mesh_layer_1_tri_0[];
 extern Gfx mat_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1[];
 extern Gfx mat_revert_BeachBallTexSpecular_BeachBallTexSpecularMat_layer1[];
 extern Gfx BeachBallTexSpecular_BeachBallTexSpecular_mesh_layer_1[];
+extern Gfx BeachBallTexSpecular_final_revert_mesh_layer_1[];

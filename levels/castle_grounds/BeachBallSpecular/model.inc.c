@@ -57,7 +57,7 @@ Vtx BeachBallSpecular_BeachBallSpecular_mesh_layer_1_vtx_0[121] = {
 	{{ {-30, 0, 0}, 0x8000, {837, 496}, {27, 143, 255, 255} }},
 	{{ {-22, 15, 13}, 0xa1e7, {923, 325}, {27, 143, 255, 255} }},
 	{{ {-26, 15, 0}, 0x91e0, {837, 325}, {27, 143, 255, 255} }},
-	{{ {-13, 26, 7}, 0xcb64, {923, 155}, {27, 143, 255, 255} }},
+	{{ {-13, 26, 8}, 0xcb64, {923, 155}, {27, 143, 255, 255} }},
 	{{ {-15, 26, 0}, 0xc360, {837, 155}, {27, 143, 255, 255} }},
 	{{ {0, 30, 0}, 0x03e0, {880, -16}, {27, 143, 255, 255} }},
 	{{ {-13, 26, -7}, 0xcb7c, {752, 155}, {27, 143, 255, 255} }},
@@ -81,7 +81,7 @@ Vtx BeachBallSpecular_BeachBallSpecular_mesh_layer_1_vtx_0[121] = {
 	{{ {0, 26, 15}, 0x0368, {923, 155}, {255, 123, 22, 255} }},
 	{{ {-7, 26, 13}, 0xe367, {837, 155}, {255, 123, 22, 255} }},
 	{{ {0, 30, 0}, 0x03e0, {880, -16}, {255, 123, 22, 255} }},
-	{{ {-13, 26, 7}, 0xcb64, {752, 155}, {255, 123, 22, 255} }},
+	{{ {-13, 26, 8}, 0xcb64, {752, 155}, {255, 123, 22, 255} }},
 	{{ {0, 30, 0}, 0x03e0, {795, -16}, {255, 123, 22, 255} }},
 	{{ {-22, 15, 13}, 0xa1e7, {752, 325}, {255, 123, 22, 255} }},
 	{{ {-26, 0, 15}, 0x9008, {752, 496}, {255, 123, 22, 255} }},
@@ -203,9 +203,13 @@ Gfx BeachBallSpecular_BeachBallSpecular_mesh_layer_1_tri_0[] = {
 
 
 Gfx mat_BeachBallSpecular_BeachBallSpecularMat_layer1[] = {
-	gsSPGeometryMode(0, G_PACKED_NORMALS | G_LIGHTING_SPECULAR | G_FOG),
+	gsSPSetGeometryMode(G_LIGHTING_SPECULAR | G_FOG | G_PACKED_NORMALS),
+	gsSPLightColor(LIGHT_1, 0xFFFFFFFF),
+	gsSPLightColor(LIGHT_2, 0x7F7F7FFF),
 	gsDPPipeSync(),
 	gsDPSetCombineLERP(0, 0, 0, SHADE, 0, 0, 0, 1, 0, 0, 0, COMBINED, 0, 0, 0, COMBINED),
+	gsDPSetFogColor(0, 0, 0, 255),
+	gsSPFogPosition(985, 1000),
 	gsDPSetAlphaDither(G_AD_NOISE),
 	gsDPSetCycleType(G_CYC_2CYCLE),
 	gsDPPipelineMode(G_PM_NPRIMITIVE),
@@ -215,7 +219,7 @@ Gfx mat_BeachBallSpecular_BeachBallSpecularMat_layer1[] = {
 };
 
 Gfx mat_revert_BeachBallSpecular_BeachBallSpecularMat_layer1[] = {
-	gsSPGeometryMode(G_PACKED_NORMALS | G_LIGHTING_SPECULAR | G_FOG, 0),
+	gsSPClearGeometryMode(G_LIGHTING_SPECULAR | G_FOG | G_PACKED_NORMALS),
 	gsDPPipeSync(),
 	gsDPSetAlphaDither(G_AD_DISABLE),
 	gsDPSetCycleType(G_CYC_1CYCLE),
@@ -232,6 +236,10 @@ Gfx BeachBallSpecular_BeachBallSpecular_mesh_layer_1[] = {
 	gsSPDisplayList(mat_BeachBallSpecular_BeachBallSpecularMat_layer1),
 	gsSPDisplayList(BeachBallSpecular_BeachBallSpecular_mesh_layer_1_tri_0),
 	gsSPDisplayList(mat_revert_BeachBallSpecular_BeachBallSpecularMat_layer1),
+	gsSPEndDisplayList(),
+};
+
+Gfx BeachBallSpecular_final_revert_mesh_layer_1[] = {
 	gsDPPipeSync(),
 	gsSPSetGeometryMode(G_LIGHTING),
 	gsSPClearGeometryMode(G_TEXTURE_GEN),

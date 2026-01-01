@@ -20,16 +20,16 @@
 
 const LevelScript level_castle_grounds_entry[] = {
 	INIT_LEVEL(),
-	LOAD_YAY0(0x7, _castle_grounds_segment_7SegmentRomStart, _castle_grounds_segment_7SegmentRomEnd), 
-	LOAD_YAY0(0xa, _water_skybox_yay0SegmentRomStart, _water_skybox_yay0SegmentRomEnd), 
+	LOAD_YAY0(0x07, _castle_grounds_segment_7SegmentRomStart, _castle_grounds_segment_7SegmentRomEnd), 
+	LOAD_YAY0(0x0A, _water_skybox_yay0SegmentRomStart, _water_skybox_yay0SegmentRomEnd), 
 	ALLOC_LEVEL_POOL(),
-	LOAD_MODEL_FROM_GEO(MODEL_BeachBallSpecular, BeachBallSpecular_geo),
-	LOAD_MODEL_FROM_GEO(MODEL_BeachBallTexSpecular, BeachBallTexSpecular_geo),
-	LOAD_MODEL_FROM_GEO(MODEL_BeachBallHilite, BeachBallHilite_geo),
-	LOAD_MODEL_FROM_GEO(MODEL_PunchBowl, PunchBowl_geo),
-	LOAD_MODEL_FROM_GEO(MODEL_Turtle, Turtle_geo),
-	LOAD_MODEL_FROM_GEO(MODEL_BumpMapSphere, BumpMapSphere_geo),
 	MARIO(MODEL_MARIO, 0x00000001, bhvMario), 
+	LOAD_MODEL_FROM_GEO(MODEL_BeachBallSpecular, BeachBallSpecular_geo), 
+	LOAD_MODEL_FROM_GEO(MODEL_BeachBallTexSpecular, BeachBallTexSpecular_geo), 
+	LOAD_MODEL_FROM_GEO(MODEL_BeachBallHilite, BeachBallHilite_geo), 
+	LOAD_MODEL_FROM_GEO(MODEL_PunchBowl, PunchBowl_geo), 
+	LOAD_MODEL_FROM_GEO(MODEL_Turtle, Turtle_geo), 
+	LOAD_MODEL_FROM_GEO(MODEL_BumpMapSphere, BumpMapSphere_geo), 
 	/* Fast64 begin persistent block [level commands] */
 	/* Fast64 end persistent block [level commands] */
 

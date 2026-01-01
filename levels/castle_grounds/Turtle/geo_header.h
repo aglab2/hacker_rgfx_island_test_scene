@@ -13,3 +13,4 @@ extern Gfx mat_revert_Turtle_TurtleShellMat_layer1[];
 extern Gfx mat_Turtle_TurtleBodyMat_layer1[];
 extern Gfx mat_revert_Turtle_TurtleBodyMat_layer1[];
 extern Gfx Turtle_Turtle_mesh_layer_1[];
+extern Gfx Turtle_final_revert_mesh_layer_1[];

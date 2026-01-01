@@ -40,3 +40,5 @@ extern Gfx castle_grounds_dl_Sand_mesh_layer_1[];
 extern Gfx castle_grounds_dl_Table_mesh_layer_1[];
 extern Gfx castle_grounds_dl_Trees_mesh_layer_1[];
 extern Gfx castle_grounds_dl_Water_mesh_layer_5[];
+extern Gfx castle_grounds_dl_final_revert_mesh_layer_1[];
+extern Gfx castle_grounds_dl_final_revert_mesh_layer_5[];
